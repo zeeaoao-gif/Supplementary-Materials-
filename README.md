@@ -1,0 +1,1 @@
+Supplementary Materials for “Frequency Regulation in High-Penetration Wind Power Systems: An Optimization Model Incorporating Interaction of Spatial Frequency Distribution and Wind Farm Characteristics”
